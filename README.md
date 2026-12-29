@@ -31,26 +31,26 @@ Built this because I wanted something close in quality to an expensive hotplate 
 
 ## BOM
 
-| Qty | Part | Package / Note | Ref |
-| :---: | :--- | :--- | :--- |
-| 1 | LCKFB-GD32VW553-HMQ6 | On 2x 1x20 2.54mm female headers | U1 |
-| 1 | CL5020A-CLDZ passive buzzer | 5x2mm SMD, 3V, 12 ohm | U2 |
-| 1 | SN74AHCT1G125 | SOT-23-5 | U3 |
-| 3 | AO3400A | SOT-23 | Q1-Q3 |
-| 5 | WS2812B | 5050 | D1-D5 |
-| 2 | SS14 | SMA | D6, D7 |
-| 1 | 18P 0.5mm FPC connector | SMD | J1 |
-| 3 | 2P JST-XH male header | 2.5mm pitch | J2-J4 |
-| 1 | 2P 5.08mm screw terminal | TB007-508-02 / WJ500V-5.08-2P (`C8465`) | J5 |
-| 1 | 10uF capacitor | 0805 | C1 |
-| 8 | 100nF capacitor | 0805 | C2-C9 |
-| 3 | 100 ohm resistor | 0805 | R1, R3, R5 |
-| 3 | 10k resistor | 0805 | R2, R4, R6 |
-| 1 | 330 ohm resistor | 0805 | R7 |
-| 3 | 4.7k resistor | 0805 (1% for R10) | R8-R10 |
-| 1 | 100k resistor | 0805 (1%) | R11 |
+| Qty | Part | Package / Note | Ref | Link |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | LCKFB-GD32VW553-HMQ6 | On female headers | U1 | [LCSC](https://www.lcsc.com/product-detail/C49304632.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.4.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D) |
+| 1 | CL5020A-CLDZ passive buzzer | 5x2mm SMD, 3V, 12 ohm | U2 | - |
+| 1 | SN74AHCT1G125 | SOT-23-5 | U3 | [LionCircuits](https://www.lioncircuits.com/parts/74AHCT1G125GW-Q10H?srsltid=AY6E963lOqq5ZIlGyoTLX41wX4-yvAdewdJbDSA30jucjGozUimjs25phb8) |
+| 3 | AO3400A | SOT-23 | Q1-Q3 | [Ktron](https://www.ktron.in/product/ao3400a-n-channel-mosfet/?srsltid=AY6E961yhvsOPHvSRpaT6T5_l6YhMvyHFXjWED50Uu3HLm8ndhE06KXa4OQ) |
+| 5 | WS2812B | 5050 | D1-D5 | [Ktron](https://www.ktron.in/product/ws2812b-rgb-smd-5050-led/?srsltid=AY6E961aE-pju3A2owTVIDuJEvh6tEGU5jmq11XPUY3BiQJGGP_sxrRDqt8) |
+| 2 | SS14 | SMA | D6, D7 | [Ktron](https://www.ktron.in/product/ss14-diode/?srsltid=AY6E963Lha1tD2CDsfpgViUC5Z4FjYcNjfKdF10cNo85iB4UmZgZNFFADGo) |
+| 1 | 18P 0.5mm FPC connector | SMD | J1 | [LCSC](https://www.lcsc.com/product-detail/C2856802.html?s_z=n_q_FPC-05F-18PH20) |
+| 3 | 2P JST-XH male header | 2.5mm pitch | J2-J4 | [Ktron](https://www.ktron.in/product/2pin-jst-xh-male-connector/?srsltid=AY6E960CLy_frkfDxTyL0VVjq3fGEQGhTCzwyp2Jzq8flcYkIFnukDHl5eE) |
+| 1 | 2P 5.08mm screw terminal | TB007-508-02 / WJ500V-5.08-2P (`C8465`) | J5 | [LCSC](https://www.lcsc.com/product-detail/C8465.html?s_z=n_q_C8465&globalKeyword=C8465) |
+| 1 | 10uF capacitor | 0805 | C1 | [Ktron](https://www.ktron.in/product/10uf-50v-multi-layered-ceramic-capacitor-mlcc-x5r-smd-0805-yageo-cc0805kkx5r9bb106/?srAtid=AY6E960XRh-uFiDV3bYPzrSLmPK7txnmx3grKN5rHwsiNbLmNfnT4r0uPH0) |
+| 8 | 100nF capacitor | 0805 | C2-C9 | [Ktron](https://www.ktron.in/product/100nf-50v-ceramic-capacitor-smd-0805/?srsltid=AY6E962VrsPXCl0YYbkej9skU-DeBYLTHD0uRCvRprjfdO2cWzKjYU0-5MQ) |
+| 3 | 100 ohm resistor | 0805 | R1, R3, R5 | [Ktron](https://www.ktron.in/product/resistor-100-ohms-1-1-8w-smd-0805/?srsltid=AY6E960GP7y2oNRvuNWXrFGOK55zWhDZ9PkZEKqH5jeEGgGlQ7LNAcmwDs0) |
+| 3 | 10k resistor | 0805 | R2, R4, R6 | [Ktron](https://www.ktron.in/product/resistor-10k-ohms-1-1-8w-smd-0805/?srsltid=AY6E9635FKg0k6lDIMDJIxo8wLjPI5SJqJuIqnHJalcbuf9b-EiXaKv1298) |
+| 1 | 330 ohm resistor | 0805 | R7 | [Ktron](https://www.ktron.in/product/resistor-330-ohms-1-1-8w-smd-0805/?srsltid=AY6E961WhSg4COn51YKKhS3TpZkeI1FYn_JdcLgJvCw8EBItuhB3TCWZuVY) |
+| 3 | 4.7k resistor | 0805 (1% for R10) | R8-R10 | [Ktron](https://www.ktron.in/product/resistor-4-7k-ohms-5-1-8w-smd-0805/?srsltid=AY6E962xY9k66FSqKaJsR15es-AzgQ4HI_EUjAGPw4uwvq6sb1Y7ld_wY9Q) |
+| 1 | 100k resistor | 0805 (1%) | R11 | [Ktron](https://www.ktron.in/product/resistor-100k-ohms-1-1-8w-smd-0805/?srsltid=AY6E961ckWxpnJSXxqbCHqRl60cQLPDKeIo8HB2wl3--12Bu0vbBeL-tb2U) |
 
-Off-board: LCKFB 2.0" ST7789 screen (`C53184555`), 18P 0.5mm FPC cable, SSR-40DA, 220V 300W PTC aluminum plate, 2x 100k NTC 3950 thermistors, 5V cooling fan.
+Off-board: [LCKFB 2.0" ST7789 screen](https://www.lcsc.com/product-detail/C53184555.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.3.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D), 18P 0.5mm FPC cable, SSR-40DA, 220V 300W PTC aluminum plate, 2x 100k NTC 3950 thermistors, 5V cooling fan.
 
 ## License
 
