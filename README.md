@@ -1,47 +1,25 @@
 # openHPC
 
-Low-voltage carrier board for driving a 220V 300W aluminum PTC hotplate through an external SSR-40DA. All mains AC stays off the board. Built around an LCKFB-GD32VW553-HMQ6 dev board on 2.54mm female headers and powered over its USB-C port.
+Low-voltage carrier board for driving a 220V 300W aluminum PTC hotplate through an external SSR-40DA.
 
 | Top | Bottom |
 | :---: | :---: |
 | ![Top View](Images/topbrd.png) | ![Bottom View](Images/btmbrd.png) |
 
-## Hardware
+## Why
 
-- LCKFB-GD32VW553-HMQ6 (160 MHz RISC-V, 4 MB Flash, 320 KB SRAM, Wi-Fi 6, BLE 5.2)
-- LCKFB 2.0" ST7789V2 screen (`C53184555`, 240x320 IPS, FT6336 touch, AP3216C light sensor, 3 buttons) over 18-pin 0.5mm FPC
-- External SSR-40DA output on a 5.08mm screw terminal, switched low-side via AO3400A
-- Dual 100k NTC 3950 inputs on 2-pin JST-XH (4.7k pull-up for plate, 100k pull-up for ambient)
-- 5V PWM cooling fan header (2-pin JST-XH) with AO3400A and SS14 flyback diode
-- 3V passive SMD buzzer (`CL5020A-CLDZ`) with AO3400A and SS14 flyback diode
-- 5x WS2812B 5050 RGB LEDs with SN74AHCT1G125 level shifter
+Built this because I wanted something close in quality to an expensive hotplate while keeping the whole build under $30, and as a successor to my previous hotplate controller (Ignis). I also didn't want to need a specific GaN charger just to power it, so the plate runs straight off wall voltage through the SSR and the board just takes a normal 5V phone charger.
+
+## Parts Used
+
+- LCKFB-GD32VW553-HMQ6
+- LCKFB 2.0" ST7789V2 screen over 18-pin 0.5mm FPC
+- FOTEK SSR-40DA switched via AO3400A on the PCB
+- Dual 100k NTC 3950 inputs via 2-pin JST-XH (4.7k pull-up for plate, 100k pull-up for ambient)
+- 5V cooling fan header (2-pin JST-XH) via AO3400A.
+- 3V passive SMD buzzer (5020A) through a AO3400A and SS14 flyback diode
+- 5x WS2812B 5050 RGB LEDs with SN74AHCT1G125 level shifter for erm.. "STATUS" purposes
 - 0805 passives and 4x M3 mounting holes
-
-## Pinout
-
-| Pin | Function | Ref |
-| :--- | :--- | :--- |
-| `PA01` | KEY1 | J1 (3) |
-| `PA02` | KEY2 | J1 (2) |
-| `PA03` | KEY3 | J1 (1) |
-| `PA04` | SSR control | Q1, J5 |
-| `PA05` | Ambient NTC | J3 |
-| `PA06` | Plate NTC | J2 |
-| `PA07` | Fan PWM | Q2, J4 |
-| `PA09` | LCD_SDA (MOSI) | J1 (12) |
-| `PA10` | LCD_BLK_PWM | J1 (17) |
-| `PA11` | LCD_SCLK | J1 (14) |
-| `PA12` | LCD_CS | J1 (9) |
-| `PA15` | Buzzer PWM | Q3, U2 |
-| `PB00` | RGB data | U3, D1-D5 |
-| `PB02` | TP_RST | J1 (6) |
-| `PB03` | LCD_RST | J1 (7) |
-| `PB04` | LCD_DC | J1 (8) |
-| `PB11` | TP_INT | J1 (18) |
-| `PB12` | I2C_SCL | J1 (4) |
-| `PB13` | I2C_SDA | J1 (5) |
-
-Unused / reserved: `PA08`, `PB15` (onboard USB-UART), `PA00`, `PC13`, `BOOT0`, `PB01`, `RESET`.
 
 ## Schematic and Layout
 
