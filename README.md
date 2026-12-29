@@ -23,11 +23,11 @@ Built this because I wanted something close in quality to an expensive hotplate 
 
 ## Schematic and Layout
 
-![Schematic](Images/schematics.png)
+![Schematic](Images/schems.png)
 
-| Top Routing | Bottom Routing |
-| :---: | :---: |
-| ![Top Routing](Images/routing_topbrd.png) | ![Bottom Routing](Images/routing_btmbrd.png) |
+| Placement | Top Routing | Bottom Routing |
+| :---: | :---: | :---: |
+| ![Placement](Images/placment.png) | ![Top Routing](Images/tprout.png) | ![Bottom Routing](Images/btrout.png) |
 
 ## BOM
 
@@ -50,7 +50,7 @@ Built this because I wanted something close in quality to an expensive hotplate 
 | 3 | 4.7k resistor | 0805 (1% for R10) | R8-R10 | [Ktron](https://www.ktron.in/product/resistor-4-7k-ohms-5-1-8w-smd-0805/?srsltid=AY6E962xY9k66FSqKaJsR15es-AzgQ4HI_EUjAGPw4uwvq6sb1Y7ld_wY9Q) |
 | 1 | 100k resistor | 0805 (1%) | R11 | [Ktron](https://www.ktron.in/product/resistor-100k-ohms-1-1-8w-smd-0805/?srsltid=AY6E961ckWxpnJSXxqbCHqRl60cQLPDKeIo8HB2wl3--12Bu0vbBeL-tb2U) |
 
-Off-board: [LCKFB 2.0" ST7789 screen](https://www.lcsc.com/product-detail/C53184555.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.3.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D), [18P 0.5mm FPC cable](https://www.sunrom.com/p/18-way-05mm-pitch-15cm-length-ffc-cable-same-direction), [SSR-40DA](https://robu.in/product/dc-ac-ssr-40da-solid-state-relay-module-3-32vdc24-380vac-40a/), [220V 300W PTC aluminum plate](https://easyspares.in/all-category/tools--instruments/soldering-equipment/other-soldering-equipment/aluminum-ptc-heating-plate-led-remover-multiperpose-hot-plate-ac-220v-300w?srsltid=AY6E962A0AW0iM8yfp858j_pmdt1S0ZZbJcJpVzmP0sd9SvjRXoCmQzk), [2x 100k NTC 3950 thermistors](https://robu.in/product/high-temperature-ntc-100k-thermistor-with-1-meter-cable/?gad_source=1&gad_campaignid=17427803012&gclid=Cj0KCQiArsjZBhCbARIsAIeuNokVPdVuUQ0hnOo1yYZ_HXC-gFgIuh_bV3bBz2Vx6E0RowAIu8Ph3eoaAvgdEALw_wcB), 5V cooling fan.
+Off-board: [LCKFB 2.0" ST7789 screen](https://www.lcsc.com/product-detail/C53184555.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.3.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D), [18P 0.5mm FPC cable](https://www.sunrom.com/p/18-way-05mm-pitch-15cm-length-ffc-cable-same-direction), [SSR-40DA](https://robu.in/product/dc-ac-ssr-40da-solid-state-relay-module-3-32vdc24-380vac-40a/), [220V 300W PTC aluminum plate](https://easyspares.in/all-category/tools--instruments/soldering-equipment/other-soldering-equipment/aluminum-ptc-heating-plate-led-remover-multiperpose-hot-plate-ac-220v-300w?srsltid=AY6E962A0AW0iM8yfp858j_pmdt1S0ZZbJcJpVzmP0sd9SvjRXoCmQzk), [2x 100k NTC 3950 thermistors](https://robu.in/product/high-temperature-ntc-100k-thermistor-with-1-meter-cable/?gad_source=1&gad_campaignid=17427803012&gclid=Cj0KCQiArsjZBhCbARIsAIeuNokVPdVuUQ0hnOo1yYZ_HXC-gFgIuh_bV3bBz2Vx6E0RowAIu8Ph3eoaAvgdEALw_wcB), [5V cooling fan](https://robu.in/product/dc-5v-4020-hydraulic-centrifugal-fan-with-xh2-54-2p-30cm-cable-size404020mm/?gad_source=1&gad_campaignid=20381096599&gclid=Cj0KCQiArsjZBhCbARIsAIeuNon7rfz_2tuxJ1uBlQevVgJRXOx2vnyCVzcvIwHuK2-43SVOUyyipzgaAscCEALw_wcB).
 
 ## License
 
