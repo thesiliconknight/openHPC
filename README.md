@@ -34,7 +34,7 @@ Built this because I wanted something close in quality to an expensive hotplate 
 | Qty | Part | Package / Note | Ref | Link |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | LCKFB-GD32VW553-HMQ6 | On female headers | U1 | [LCSC](https://www.lcsc.com/product-detail/C49304632.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.4.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D) |
-| 1 | CL5020A-CLDZ passive buzzer | 5x2mm SMD, 3V, 12 ohm | U2 | - |
+| 1 | 5020A passive buzzer | 5x2mm SMD, 3V | U2 | [LCSC](https://www.lcsc.com/product-detail/C7544810.html?s_z=n_q_l_5020A&spm=wm.fly.bg.0.stp___wm.ssy.ml.0-0.ent&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVFRUTlJbUDsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
 | 1 | SN74AHCT1G125 | SOT-23-5 | U3 | [LionCircuits](https://www.lioncircuits.com/parts/74AHCT1G125GW-Q10H?srsltid=AY6E963lOqq5ZIlGyoTLX41wX4-yvAdewdJbDSA30jucjGozUimjs25phb8) |
 | 3 | AO3400A | SOT-23 | Q1-Q3 | [Ktron](https://www.ktron.in/product/ao3400a-n-channel-mosfet/?srsltid=AY6E961yhvsOPHvSRpaT6T5_l6YhMvyHFXjWED50Uu3HLm8ndhE06KXa4OQ) |
 | 5 | WS2812B | 5050 | D1-D5 | [Ktron](https://www.ktron.in/product/ws2812b-rgb-smd-5050-led/?srsltid=AY6E961aE-pju3A2owTVIDuJEvh6tEGU5jmq11XPUY3BiQJGGP_sxrRDqt8) |
@@ -50,7 +50,7 @@ Built this because I wanted something close in quality to an expensive hotplate 
 | 3 | 4.7k resistor | 0805 (1% for R10) | R8-R10 | [Ktron](https://www.ktron.in/product/resistor-4-7k-ohms-5-1-8w-smd-0805/?srsltid=AY6E962xY9k66FSqKaJsR15es-AzgQ4HI_EUjAGPw4uwvq6sb1Y7ld_wY9Q) |
 | 1 | 100k resistor | 0805 (1%) | R11 | [Ktron](https://www.ktron.in/product/resistor-100k-ohms-1-1-8w-smd-0805/?srsltid=AY6E961ckWxpnJSXxqbCHqRl60cQLPDKeIo8HB2wl3--12Bu0vbBeL-tb2U) |
 
-Off-board: [LCKFB 2.0" ST7789 screen](https://www.lcsc.com/product-detail/C53184555.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.3.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D), 18P 0.5mm FPC cable, SSR-40DA, 220V 300W PTC aluminum plate, 2x 100k NTC 3950 thermistors, 5V cooling fan.
+Off-board: [LCKFB 2.0" ST7789 screen](https://www.lcsc.com/product-detail/C53184555.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.3.xh___wm.ppx.1.0-0.a&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVlJWR1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D), [18P 0.5mm FPC cable](https://www.sunrom.com/p/18-way-05mm-pitch-15cm-length-ffc-cable-same-direction), [SSR-40DA](https://robu.in/product/dc-ac-ssr-40da-solid-state-relay-module-3-32vdc24-380vac-40a/), [220V 300W PTC aluminum plate](https://easyspares.in/all-category/tools--instruments/soldering-equipment/other-soldering-equipment/aluminum-ptc-heating-plate-led-remover-multiperpose-hot-plate-ac-220v-300w?srsltid=AY6E962A0AW0iM8yfp858j_pmdt1S0ZZbJcJpVzmP0sd9SvjRXoCmQzk), [2x 100k NTC 3950 thermistors](https://robu.in/product/high-temperature-ntc-100k-thermistor-with-1-meter-cable/?gad_source=1&gad_campaignid=17427803012&gclid=Cj0KCQiArsjZBhCbARIsAIeuNokVPdVuUQ0hnOo1yYZ_HXC-gFgIuh_bV3bBz2Vx6E0RowAIu8Ph3eoaAvgdEALw_wcB), 5V cooling fan.
 
 ## License
 
