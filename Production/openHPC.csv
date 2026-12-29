@@ -1,20 +1,26 @@
-"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"C1";"C_0805_2012Metric";1;"10uF";;;
-2;"C2, C3, C4, C5, C6, C7, C8, C9";"C_0805_2012Metric";8;"0.1uF";;;
-3;"D1, D2, D3, D4, D5";"LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm";5;"WS2812B";;;
-4;"D6, D7";"D_SMA";2;"SS14";;;
-5;"FPC1";"FPC-SMD_18P-P0.50_FPC-05F-18PH20";1;"FPC-05F-18PH20";;;
-6;"J2";"JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical";1;"NTC_1_CONN";;;
-7;"J3";"JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical";1;"NTC_2_CONN";;;
-8;"J4";"JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical";1;"FAN_CONN";;;
-9;"J5";"TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal";1;"SSR_CONN";;;
-10;"Q1, Q2, Q3";"SOT-23";3;"AO3400A";;;
-11;"R1, R3, R5";"R_0805_2012Metric";3;"100E";;;
-12;"R2, R4, R6";"R_0805_2012Metric";3;"10k";;;
-13;"R7";"R_0805_2012Metric";1;"330E";;;
-14;"R8, R9";"R_0805_2012Metric";2;"4.7K";;;
-15;"R10";"R_0805_2012Metric";1;"4.7k";;;
-16;"R11";"R_0805_2012Metric";1;"100k";;;
-17;"U1";"RaspberryPi_Pico_Common_Unspecified_edited";1;"~";;;
-18;"U2";"BUZ-SMD_3P-L5.0-W5.0-P3.50-BL";1;"HYG-5020A";;;
-19;"U3";"SOT95P280X145-5N";1;"SN74AHCT1G125DBVT";;;
+Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
+LCKFB GD32 Dev-Board,Part,1,400.00,400.00,https://www.lcsc.com/product-detail/C49304632.html?s_z=h_q_JLCLAB&spm=wm.fly.bg.4.xh&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcUlJQTlVfVDsOAxUeFF5JWBYZEEoKFBINSQcJGk4MFQUIE0wKAhAHHg1BVlFXQVlADxALGw%3D%3D,LionCircuits,Grant,buying via a importer so prices may change and the alr include customs etc in the price and import it for us
+LCKFB 2.0 inch screen,Part,1,800.00,800.00,https://www.lcsc.com/product-detail/C53184555.html?spm=wm.fly.bg.3.xh&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcUVRRQVRbXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4MFQUIE0wKAhAHHg1BVlFXQVlADxALGw%3D%3D,LionCircuits,Grant,same as above
+A03400A,Part,3,4.00,12.00,https://www.ktron.in/product/ao3400a-n-channel-mosfet/?srsltid=AY6E961yhvsOPHvSRpaT6T5_l6YhMvyHFXjWED50Uu3HLm8ndhE06KXa4OQ,Robu.in,Grant,
+WS2812B,Part,5,4.50,22.50,https://www.ktron.in/product/ws2812b-rgb-smd-5050-led/?srsltid=AY6E961aE-pju3A2owTVIDuJEvh6tEGU5jmq11XPUY3BiQJGGP_sxrRDqt8,ktron,Grant,
+5020A passive buzzer,Part,1,50.00,50.00,https://www.lcsc.com/product-detail/C7544810.html?s_z=n_q_l_5020A&spm=wm.fly.bg.0.stp___wm.ssy.ml.0-0.ent&lcsc_vid=FQIIBgdQElVXXgBSQFRaBV1WR1QNAlwAEgNbVgYDTlcxVlNfT1RcVFRUTlJbUDsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D,LionCircuits,Grant,
+SN74AHCT1G125,Part,2,16.41,32.82,https://www.lioncircuits.com/parts/74AHCT1G125GW-Q10H?srsltid=AY6E963lOqq5ZIlGyoTLX41wX4-yvAdewdJbDSA30jucjGozUimjs25phb8,LionCircuits,Grant,
+SS14,Part,20,0.95,19.00,https://www.ktron.in/product/ss14-diode/?srsltid=AY6E963Lha1tD2CDsfpgViUC5Z4FjYcNjfKdF10cNo85iB4UmZgZNFFADGo,Ktron,Grant,
+FPC-05F-18PH20,Part,5,11.00,55.00,https://www.lcsc.com/product-detail/C2856802.html?s_z=n_q_FPC-05F-18PH20,LionCircuits,Grant,
+2P JST-XH,Part,25,0.81,20.25,https://www.ktron.in/product/2pin-jst-xh-male-connector/?srsltid=AY6E960CLy_frkfDxTyL0VVjq3fGEQGhTCzwyp2Jzq8flcYkIFnukDHl5eE,Ktron,Grant,
+KANGNEX WJ500V-5.08-2P,Part,5,13.00,65.00,https://www.lcsc.com/product-detail/C8465.html?s_z=h_q_C8465&globalKeyword=C8465,LionCircuits,Grant,
+10uF capacitor,Part,3,7.98,23.94,https://www.ktron.in/product/10uf-50v-multi-layered-ceramic-capacitor-mlcc-x5r-smd-0805-yageo-cc0805kkx5r9bb106/?srAtid=AY6E960XRh-uFiDV3bYPzrSLmPK7txnmx3grKN5rHwsiNbLmNfnT4r0uPH0,ktron,Grant,
+100nF capacitor,Part,15,1.15,17.25,https://www.ktron.in/product/100nf-50v-ceramic-capacitor-smd-0805/?srsltid=AY6E962VrsPXCl0YYbkej9skU-DeBYLTHD0uRCvRprjfdO2cWzKjYU0-5MQ,ktron,Grant,
+100 ohm resistor,Part,1,0.30,0.30,https://www.ktron.in/product/resistor-100-ohms-1-1-8w-smd-0805/?srsltid=AY6E960GP7y2oNRvuNWXrFGOK55zWhDZ9PkZEKqH5jeEGgGlQ7LNAcmwDs0,ktron,Grant,
+10k resistor,Part,40,0.39,15.60,https://www.ktron.in/product/resistor-10k-ohms-1-1-8w-smd-0805/?srsltid=AY6E9635FKg0k6lDIMDJIxo8wLjPI5SJqJuIqnHJalcbuf9b-EiXaKv1298,ktron,Grant,
+330 ohm resistor,Part,40,0.30,12.00,https://www.ktron.in/product/resistor-330-ohms-1-1-8w-smd-0805/?srsltid=AY6E961WhSg4COn51YKKhS3TpZkeI1FYn_JdcLgJvCw8EBItuhB3TCWZuVY,ktron,Grant,
+4.7k resistor,Part,40,0.48,19.20,https://www.ktron.in/product/resistor-4-7k-ohms-5-1-8w-smd-0805/?srsltid=AY6E962xY9k66FSqKaJsR15es-AzgQ4HI_EUjAGPw4uwvq6sb1Y7ld_wY9Q,ktron,Grant,
+100k resistor,Part,40,0.30,12.00,https://www.ktron.in/product/resistor-100k-ohms-1-1-8w-smd-0805/?srsltid=AY6E961ckWxpnJSXxqbCHqRl60cQLPDKeIo8HB2wl3--12Bu0vbBeL-tb2U,ktron,Grant,
+4020 5V Fan,Part,1,120.00,120.00,https://robu.in/product/dc-5v-4020-hydraulic-centrifugal-fan-with-xh2-54-2p-30cm-cable-size404020mm/?gad_source=1&gad_campaignid=20381096599&gclid=Cj0KCQiArsjZBhCbARIsAIeuNon7rfz_2tuxJ1uBlQevVgJRXOx2vnyCVzcvIwHuK2-43SVOUyyipzgaAscCEALw_wcB,Robu.in,Grant,
+18-pin fpc cable,Part,1,30.00,30.00,https://www.sunrom.com/p/18-way-05mm-pitch-15cm-length-ffc-cable-same-direction,Sunrom,Grant,
+NTC 100K Thermistor,Part,2,45.00,90.00,https://robu.in/product/high-temperature-ntc-100k-thermistor-with-1-meter-cable/?gad_source=1&gad_campaignid=17427803012&gclid=Cj0KCQiArsjZBhCbARIsAIeuNokVPdVuUQ0hnOo1yYZ_HXC-gFgIuh_bV3bBz2Vx6E0RowAIu8Ph3eoaAvgdEALw_wcB,Robu.in,Grant,
+SSR-4ODA,Part,1,280.00,280.00,https://robu.in/product/dc-ac-ssr-40da-solid-state-relay-module-3-32vdc24-380vac-40a/,Robu.in,Already own,
+3OOW PTC HEATER,Part,1,430.00,430.00,https://easyspares.in/all-category/tools--instruments/soldering-equipment/other-soldering-equipment/aluminum-ptc-heating-plate-led-remover-multiperpose-hot-plate-ac-220v-300w?srsltid=AY6E962A0AW0iM8yfp858j_pmdt1S0ZZbJcJpVzmP0sd9SvjRXoCmQzk,IDK from anywhere,Already own,
+pcb,PCB,1,1090.00,1090.00,https://www.lioncircuits.com/,LionCircuits,Grant,ts is a pcb
+Total,,,,3616.86,,,,
+Grant total,,,,2906.86,,,,
